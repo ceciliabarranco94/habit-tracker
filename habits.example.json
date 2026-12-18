@@ -1,0 +1,25 @@
+{
+  "habits": [
+    {
+      "id": 1,
+      "name": "Ejemplo de hábito actual",
+      "status": "current",
+      "streak_days": 0,
+      "last_completed": null
+    },
+    {
+      "id": 2,
+      "name": "Ejemplo de hábito en proceso",
+      "status": "building",
+      "streak_days": 0,
+      "last_completed": null
+    },
+    {
+      "id": 3,
+      "name": "Ejemplo de hábito futuro",
+      "status": "future",
+      "streak_days": 0,
+      "last_completed": null
+    }
+  ]
+}
